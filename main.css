@@ -1,0 +1,147 @@
+header{
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: left;
+    padding: 12px;
+ }
+ .tag{
+    background-color: rgb(41, 41, 41);
+    display: inline;
+    color: rgb(255, 255, 255);
+    padding: 6px;
+    border-radius: 10px;
+}
+body{
+    margin: 0;
+    color: #f7f7f5;
+    background-color: rgb(0, 0, 0);
+    width: 100vw;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+ header p{
+    display: inline;
+    margin: 0;
+    padding: 30px 40px;
+ }
+ .left-block{
+    background-color: #df2948;
+    width: 43%;
+    margin-bottom: 16px;
+    vertical-align: top;
+    display: inline-block;
+    border-radius: 30px;
+    margin-right: 2%;
+    padding: 30px;
+    padding-bottom: 100px;
+ }
+ .right-block{
+    width: 48%;
+    margin-bottom: 16px;
+    vertical-align: top;
+    display: inline-block;
+ }
+ .block1{
+    background-color: #f7f7f5;
+    width: auto;
+    margin-bottom: 16px;
+    color: #111111;
+    display: block;
+    border-radius: 30px;
+    padding: 30px;
+ }
+ .block2{
+    background-color: #f7f7f5;
+    width: auto;
+    margin-bottom: 16px;
+    color: #111111;
+    display: block;
+    border-radius: 30px;
+    padding: 30px;
+ }
+.main-container{
+    padding: 30px 40px;
+}
+.word-hack{
+    font-size: 95px;
+    line-height: 0.85;
+    display: block;
+}
+.word-day{
+    font-size: 120px;
+    line-height: 0.85;
+    margin-top: -10px;
+    display: block;
+    color: #ffcfcf;
+}
+.HeadShoulders{
+    font-size: 35px;
+    line-height: 0.85;
+}
+.i-love-compas3d{
+    font-size: 35px;
+    line-height: 0.85;
+    font-weight: bold;
+}
+.circle{
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 20px;
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    background-color: #1c1c1c;
+    color: #f7f7f5;
+    text-align: center;
+    margin: 0;
+    font-size: 38px;
+    font-weight: bold;
+}
+.info{
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 20px
+}
+.Yellow{
+    background-color: rgb(242, 213, 54);
+    border-radius: 999px;
+    padding: 4px 12px;
+    display: inline-block;
+    margin-bottom: -12px;
+    position: relative;
+    vertical-align: top;
+    margin-right: -25px;
+}
+.lift-enjoers{
+    background-color: #111111;
+    font-style: italic;
+    display: inline;
+    padding: 6px;
+    border-radius: 15px 0 15px 0;
+}
+.team{
+    color: #ffbdbd;
+}
+#swag{
+    width: 100%;
+    background-color: #292929;
+    color: rgb(247 247 245);
+    font-weight: bold;
+    border: none;
+    padding: 18px;
+    border-radius: 999px;
+    cursor: pointer;
+}
+#swag:hover {
+    background-color: #f2d536;
+    color: rgb(247 247 245);
+}
+.twentyfive{
+    padding-top: 30px;
+    margin: 0;
+    line-height: 1;
+}
+.oct{
+    margin-top: -5px;
+    font-size: 16px;
+    font-weight: bold;
+}
